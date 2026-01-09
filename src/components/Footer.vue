@@ -68,7 +68,7 @@
 </template>
 
 <script setup>
-import watermarkImg from "../assets/watermark.png";
+import watermarkImg from "../assets/watermark.webp";
 </script>
 
 <style scoped>

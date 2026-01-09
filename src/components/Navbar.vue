@@ -27,6 +27,9 @@
         <RouterLink to="/department" class="nav-link hover:text-primary transition">
           Department
         </RouterLink>
+        <RouterLink to="/faq" class="nav-link hover:text-primary transition">
+          FAQ
+        </RouterLink>
       </div>
 
       <!-- HAMBURGER (MOBILE) -->
@@ -64,6 +67,7 @@
 
         <RouterLink @click="isOpen = false" to="/" class="nav-link hover:text-primary transition">Home</RouterLink>
         <RouterLink @click="isOpen = false" to="/department" class="nav-link hover:text-primary transition">Department</RouterLink>
+        <RouterLink @click="isOpen = false" to="/faq" class="nav-link hover:text-primary transition">FAQ</RouterLink>
       </div>
     </aside>
   </nav>
@@ -88,7 +92,7 @@ const isOpen = ref(false);
     bottom: 0;
     width: 100%;
     height: 2px;
-    background-color: #5ec5d4; /* primary */
+    background-color: #5ec5d4; 
     transform: scaleX(0);
     transform-origin: right;
     transition: transform 0.3s ease;

@@ -206,7 +206,7 @@
 </template>
 
 <script setup>
-import imgBackground from "../assets/department.jpg"
+import imgBackground from "../assets/department.webp"
 import bpi from "../assets/bpi.jpg"
 import medfo from "../assets/medfo.png"
 import hublu from "../assets/hublu.png"

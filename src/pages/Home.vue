@@ -76,22 +76,17 @@
         
         <!-- Bingkai Foto -->
         <div class="relative z-10 p-4 shadow-2xl">
-          <!-- HAPUS rounded-2xl di sini -->
           <div class="relative text-center overflow-hidden"> 
-              <!-- Angka Tahun Background -->
               <span class="font-amarante text-white text-8xl md:text-9xl opacity-5 absolute inset-0 flex items-center justify-center select-none">
                 1982
               </span>
-              
-              <!-- Pastikan TIDAK ADA class rounded-xxx di sini -->
-              <img 
+                            <img 
                 :src="imgTentang" 
                 alt="TPKH ITS Member" 
                 class="w-full h-[400px] object-cover relative z-10 shadow-inner"
               />
           </div>
 
-          <!-- Badge Sejarah (Tetap biarkan rounded agar estetik sebagai elemen terpisah) -->
           <div class="absolute -bottom-6 -left-6 bg-[#710096] border border-[#a782ec]/30 text-[#f6f7a9] p-5 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.5)] z-20">
               <p class="font-amarante text-2xl">Established</p>
               <p class="text-[10px] opacity-80 uppercase tracking-[0.2em]">Sejak 1982-1983</p>
@@ -123,7 +118,6 @@
             </p>
           </div>
 
-          <!-- Kartu Nilai (Asas) - Transparan & Border Light -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="p-5 border border-white/10 bg-white/5 rounded-2xl hover:bg-white/10 transition duration-300">
               <h4 class="font-bold text-[#5ec5d4] mb-1">Kekeluargaan</h4>
@@ -135,7 +129,6 @@
             </div>
           </div>
 
-          <!-- Struktur Kepemimpinan - Highlight dengan warna GSM Kuning Lembut -->
           <div class="bg-[#f6f7a9]/10 p-6 rounded-2xl space-y-4 border border-[#f6f7a9]/20 backdrop-blur-md">
             <p class="text-gray-200">
               Dipimpin oleh <span class="text-[#f6f7a9] font-semibold">Ketua Umum</span> sebagai pembina, dan 
@@ -302,9 +295,9 @@
 </template>
 
 <script setup>
-import imgBackground from "../assets/bali.jpg" 
-import imgLogo from "../assets/logo.png" 
-import imgTentang from "../assets/tentang.jpg" 
+import imgBackground from "../assets/bali.webp" 
+import imgLogo from "../assets/logo.webp" 
+import imgTentang from "../assets/tentang.webp" 
 
 import { ref, onMounted } from 'vue';
 
